@@ -1,32 +1,57 @@
+# -----------------------
+# OS Files
+# -----------------------
 .DS_Store
+Thumbs.db
 
+# -----------------------
+# Cache & Logs
+# -----------------------
 application/cache/*
 !application/cache/index.html
 
 application/logs/*
 !application/logs/index.html
 
+# Keep internal .htaccess files
 !application/*/.htaccess
 
-composer.lock
-tests/mocks/database/ci_test.sqlite
+# -----------------------
+# Uploads (Do NOT push user files)
+# -----------------------
+uploads/*
+!uploads/index.html
 
+# -----------------------
+# Composer Dependencies
+# -----------------------
+vendor/
+composer.lock
+
+# -----------------------
+# Unit Test files (not required on production)
+# -----------------------
+tests/mocks/database/ci_test.sqlite
+/tests/tests/
+/tests/results/
+
+# -----------------------
+# CodeIgniter Docs Build
+# -----------------------
 user_guide_src/build/*
 user_guide_src/cilexer/build/*
 user_guide_src/cilexer/dist/*
 user_guide_src/cilexer/pycilexer.egg-info/*
-/vendor/
 
+# -----------------------
 # IDE Files
-#-------------------------
-/nbproject/
-.idea/*
+# -----------------------
+nbproject/
+.idea/
+*.sublime-workspace
+*.sublime-project
 
-## Sublime Text cache files
+# Sublime Text cache files
 *.tmlanguage.cache
 *.tmPreferences.cache
 *.stTheme.cache
-*.sublime-workspace
-*.sublime-project
-/tests/tests/
-/tests/results/
