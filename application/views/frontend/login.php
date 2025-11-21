@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Login -MySpotify</title>
     <!-- Inside login.html or register.html -->
-    <link rel="icon" type="image/svg+xml" href="../assets/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.png">
     <link rel="stylesheet" href="<?php echo base_url('assets/css/vendor.css?v=2'); ?>">
     <script src="<?php echo base_url();?>assets/js/script.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
