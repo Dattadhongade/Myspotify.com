@@ -1,0 +1,617 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Rubik", sans-serif;
+    /* position: fixed;
+    /* top: calc(60px+10px);
+    bottom: calc(100px+10px); */
+    
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+    color: white;
+    left: 0;
+}
+
+
+
+/* Navbar css */
+.main-header {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+}
+
+.nav {
+    justify-content: space-between;
+}
+
+.logo {
+
+    cursor: pointer;
+    /* margin-left: -30px; */
+    margin-right: -100px;
+}
+
+.f1 {
+    justify-content: space-between;
+    margin-left: -100px;
+}
+
+.home {
+    background-color: #302f2f34;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    /* opacity: 0.3; */
+}
+
+/* ===================Search bar css ============================================ */
+.search_bar {
+    padding: 15px 20px;
+    position: relative;
+    width: 450px;
+}
+
+.search_icon {
+    position: absolute;
+    left: 30px;
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+.search_bar input {
+    width: 100%;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    padding: 15px 20px 15px 45px;
+    background-color: #413f3fa4;
+    border: none;
+    font-weight: 700;
+    color: rgb(240, 234, 234);
+    cursor: text;
+}
+
+.search_input_icons {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: transparent;
+    opacity: 0.6;
+}
+
+.search_input_icons button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.close {
+    font-weight: bolder;
+    width: 22px;
+}
+
+#browse {
+    border-left: 2px solid rgba(255, 255, 255, 0.63);
+    padding-left: 15px;
+}
+
+/* ===================Search bar css finish ============================================ */
+
+/* ========================== remove small close button===================================== */
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+
+/* ========================== remove small close button finish ===================================== */
+
+/* ======================== Navbar Buttons section ==============================*/
+
+.promo_buttons {
+    padding-right: 10px;
+    border-right: 2px solid white;
+}
+
+.salogin {
+    gap: 20px;
+}
+
+.install_app {
+    /* padding-left: 20px; */
+    color: #b3b3b3ee
+}
+
+.install {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: rgba(255, 255, 255, 0.774);
+    font-weight: 500;
+    margin-right: -18px;
+}
+
+.install img {
+    margin-top: 7px;
+}
+
+.btn-signup {
+    background-color: transparent;
+    color: #b3b3b3;
+    padding: 5px;
+    border: none;
+    font-weight: 600;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+    
+}
+.dropdown-menu{
+    position: absolute;
+    list-style: none;
+    margin-top: 13px;
+    background-color: #000000;
+    padding: 0px 67px 30px 10px;
+ 
+    border-radius: 8px;
+    display: none;  
+}
+.dropdown-menu1{
+    position: absolute;
+    list-style: none;
+    margin-top: 13px;
+    background-color: #000000;
+    /* padding: 0px 33px 30px 10px; */
+    border-radius: 8px;
+    display: none;  
+}
+.dropdown-item{
+     display: block;
+    width: 100%;
+    padding: var(--bs-dropdown-item-padding-y) var(--bs-dropdown-item-padding-x);
+    clear: both;
+    font-weight: 400;
+    color: var(--bs-dropdown-link-color);
+    text-align: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+    border-radius: var(--bs-dropdown-item-border-radius, 0);
+    margin: 8px 50px 15px 10px;
+}
+
+.no-hover {
+    background-color: transparent;
+    color: #cfcaca;
+    padding: 5px;
+    border: none;
+    font-weight: 600;
+    font-size: medium;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* ======================== Navbar Buttons section finish  ==============================*/
+
+
+
+/* ======================================================================== */
+/* All hover butons  */
+
+.btn:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+.SupLogin button:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+.install_app:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+
+/* ============================== Finish ============================== */
+
+/* ====================================================================== */
+
+
+/* Body css */
+
+
+
+.section {
+
+    display: flex;
+    position: fixed;
+    /* min-height: 70vh; */
+    top: 60px;
+    margin: 8px;
+    gap: 5px;
+    z-index: -1;
+}
+
+
+.left-section {
+    background-color: hsla(0, 0%, 9%, 0.774);
+    height: 88vh;
+    width: 30vw;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    /* prevents layout overflow */
+}
+
+.left-header {
+    position: relative;
+    margin: 0;
+    
+}
+
+.your-library {
+    justify-content: space-between;
+    margin: 20px;
+    padding: 5px;
+    position: relative;
+}
+
+.your-library button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.popup-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    position: absolute;
+    right: 45px;
+    background-color: #33333379;
+    text-align: end;
+    padding: 10px;
+    border-radius: 10px;
+    display: none;
+}
+
+ .play-section {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px 0!important;
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+    scroll-behavior: smooth;
+    scrollbar-width: 15px;
+    scrollbar-color: transparent transparent;
+    transition: scrollbar-color 0.3s;
+}
+
+.play-section:hover {
+    scrollbar-color: #6b696928 transparent !important;
+}
+
+
+.list_data {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 14px;
+    padding: 8px ;
+    margin: 3px 10px;
+    border: 1px solid #333 !important;  
+    border-radius: 6px !important;      
+    transition: none !important;        
+}
+
+
+.sr_no {
+    font-weight: bold;
+    color: #b3b3b3;
+    width: 20px;
+    text-align: center;
+}
+
+
+
+.list_img .play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.play-btn{
+    color: white;
+    filter: invert();
+    cursor: pointer;
+}
+
+.list_img .play-btn img {
+   width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+ .list_img img {
+  width: 50px !important;
+  height: 50px !important;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.list_img {
+  position: relative;
+
+  flex-shrink: 0;
+}
+.list_img:hover .play-btn {
+  opacity: 1;
+}
+
+.song_data {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+    
+}
+
+.song_title span {
+    font-weight: 600;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.details span {
+    color: #b3b3b3;
+    font-size: 12px;
+}
+
+.play img, .more_options img {
+    height: 18px;
+    width: 18px;
+    cursor: pointer;
+    filter: invert(0.7);
+    opacity: 1;
+}
+
+
+.f3 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 16px;
+    font-size: 12px;
+    color: #b3b3b3;
+    background-color: #121212;
+}
+
+.sec-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.cookies {
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.cookies:hover {
+    text-decoration: underline;
+    color: white;
+    cursor: pointer;
+}
+
+.f3 button {
+    display: flex;
+    align-items: center;
+    overflow-wrap: anywhere;
+    border-radius: 20px;
+    box-sizing: border-box;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 13px 6px 13px;
+    gap: 6px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.f3 button:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+.f-data {
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px 0px 20px 0px;
+    cursor: pointer;
+}
+
+.eng-btn {
+    margin: 0 20px 0 20px;
+    margin-left: 0px;
+}
+
+
+
+/* =============================== rigth section code ============================= */
+
+
+
+.spotifyPlaylists h1{
+   padding: 15px 0 0 15px;  
+}
+
+.right-section {
+    background-color: hsla(0, 2%, 12%, 0.7);
+    /* border: 2px solid red; */
+    height: 75vh !important;
+    width: 68vw;
+    border-radius: 5px;
+}
+
+.cardContainer {
+    margin: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    max-height: 50vh; 
+}
+
+.card {
+    width: 140px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #1c1b1b;
+    position: relative;
+    transition: all .9s;
+}
+
+.card:hover {
+    background-color: rgb(46, 45, 45);
+    cursor: pointer;
+    --a: 1;
+}
+
+.card>* {
+    padding-top: 10px;
+}
+.card p{
+    color: #b3b3b3;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+
+.playbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 7px;
+    filter: invert(1);
+    background: #ebebeb;
+    border-radius: 10px;
+    width: 90%;
+    padding-left: 24px;
+    width: 66vw;
+    min-height: 40px;
+    /* border: 1px solid rgb(8, 8, 8); */
+}
+
+.volume {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-right: 10px;
+}
+
+.seekbar {
+    height: 4px;
+    width: 95%;
+    background: black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 3px;
+    margin: 6px;
+    cursor: pointer;
+}
+
+.circle {
+    width: 13px;
+    height: 13px;
+    border-radius: 13px;
+    background-color: black;
+    position: relative;
+    bottom: 5px;
+    left: 0%;
+    transition: left 0.5s;
+}
+
+.songbuttons img {
+    cursor: pointer;
+}
+
+.timevol {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+.songinfo {
+    color: black;
+    padding: 0 12px;
+    width: 250px;
+}
+
+.songtime {
+    width: 125px;
+    color: black;
+    padding: 0 12px;
+}
+
+
+.volume {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.range input {
+    cursor: pointer;
+}
+
+.abovebar {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    width: 100%;
+}

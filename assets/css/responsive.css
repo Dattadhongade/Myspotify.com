@@ -1,0 +1,428 @@
+/* ==========================================================
+      MOBILE HEADER (≤ 768px)
+      Show: LOGO | SMALL SEARCH BAR (with icon) | LOGOUT
+========================================================== */
+@media (max-width: 768px) {
+
+    /* Hide unnecessary items */
+    .home,
+    .promo_buttons,
+    .salogin .dropdown,
+    .salogin .SupLogin,
+    .search_input_icons,   /* hide close + browse buttons */
+    .f1,
+    .nav .f1,
+    .salogin .install {
+        display: none !important;
+    }
+    .nav .f2 img:not(.logo):not(.search_icon) {
+    display: none !important;
+    }
+
+
+    /* Logo small */
+    .logo {
+        width: 30px !important;
+        margin: 0 !important;
+    }
+    /* FIX: Ensure search icon is always visible */
+    .search_icon {
+        display: block !important;
+    }
+
+    /* ========== Compact Mobile Search Bar ========== */
+    .search_bar {
+        display: flex !important;
+        align-items: center !important;
+        width: 55vw !important;        /* perfect mobile width */
+        padding: 6px 10px !important;
+        /* background-color: #2d2d2d !important; */
+        border-radius: 20px !important;
+        position: relative !important;
+    }
+
+    /* Search icon inside bar – ensure VISIBILITY */
+    .search_icon {
+        display: block !important;
+        position: absolute !important;
+        left: 12px !important;
+        top: 50% !important;
+        transform: translateY(-50%) !important;
+        width: 18px !important;
+        opacity: 1 !important;
+        z-index: 10 !important;
+        filter: invert(1);
+    }
+
+    /* Input text adjustments */
+    .search_bar input {
+        padding: 7px 10px 7px 34px !important; /* space for icon */
+        font-size: 13px !important;
+        height: 30px !important;
+        border-radius: 20px !important;
+        font-weight: 400;
+    }
+
+    /* ========== Logout Button ========== */
+    .install_app {
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    .install_app .btn-login {
+        padding: 6px 14px !important;
+        font-size: 13px !important;
+        border-radius: 20px !important;
+        background-color: white !important;
+        color: black !important;
+        margin-right: 15px !important;   /* ← ADDED AS YOU REQUESTED */
+    }
+
+    /* Header alignment */
+    .main-header {
+        height: 60px;
+        padding: 0 12px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+
+    .f2 {
+        width: 100%;
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    .salogin {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+    }
+}
+/* ==========================================================
+      TABLET VIEW FIX  (768px – 1024px)
+      Prevent overflow + proper shrink
+========================================================== */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* Hide unwanted elements */
+    .home,
+    .salogin .dropdown,
+    .salogin .SupLogin,
+    .search_input_icons,
+    .salogin .install {
+        display: none !important;
+    }
+    .nav .f2 img:not(.logo):not(.search_icon) {
+    display: none !important;
+    }
+
+
+    /* Flexible header to avoid overflow */
+    .main-header {
+        height: 60px;
+        /* padding: 0 12px !important; */   
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        overflow: hidden !important;
+    }
+
+    .f2 {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 6px !important;
+        flex-wrap: nowrap !important;
+        min-width: 0 !important;
+    }
+
+    /* =============== SEARCH BAR ================= */
+    .search_bar {
+        display: flex !important;
+        align-items: center !important;
+        background-color: #413f3f!important;
+        border-radius: 20px !important;
+        margin-left: 30px !important;
+
+        /* responsive width + no overflow */
+        width: 100% !important;
+        max-width: 280px !important;
+        min-width: 140px !important;
+
+        padding: 6px 10px !important;
+        flex-shrink: 1 !important;
+    }
+
+    .search_icon {
+        display: block !important;
+        position: absolute !important;
+        left: 10px !important;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 18px !important;
+        opacity: 0.8;
+    }
+
+    .search_bar input {
+        padding: 7px 10px 7px 32px !important;
+        font-size: 14px !important;
+        height: 30px !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* =============== PROMO BUTTONS =============== */
+    .promo_buttons {
+        display: flex !important;
+        gap: 6px !important;
+        flex-shrink: 1 !important;
+    }
+
+    .promo_buttons .btn {
+        padding: 5px 8px !important;
+        font-size: 12px !important;
+        border-radius: 15px !important;
+        white-space: nowrap !important;
+    }
+
+    /* =============== LOGOUT BUTTON =============== */
+    .install_app {
+        display: block !important;
+        flex-shrink: 0 !important;
+    }
+
+    .install_app .btn-login {
+
+        font-size: 12px !important;
+        border-radius: 20px !important;
+        background-color: white !important;
+        color: black !important;
+        margin-right: 20px !important;
+        margin-left: 5px !important;
+        white-space: nowrap !important;
+    }
+
+    /* Right side */
+    .salogin {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        flex-shrink: 0 !important;
+        gap: 5px;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+
+    /* Back + Plus buttons */
+    #backMobile, #plus-btn {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: 1px solid #555;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    /* Your Library Header */
+    .your-library {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px;
+    }
+
+    /* Mobile Sidebar */
+    .left-section {
+        display: none;  /* Important fix */
+        width: 100% !important;
+        position: fixed !important;
+        top: 60px;
+        left: 0;
+        height: calc(100vh - 60px);
+        background: #000000f0 !important;
+        overflow-y: auto !important;
+        z-index: 999;
+    }
+
+    /* Hide footer */
+    .left-footer {
+        display: none !important;
+    }
+
+    .right-section {
+        width: 100% !important;
+    }
+}
+
+/* ======================================================
+      TABLET VIEW (700px – 1100px)
+      Reduce left width + fix playlist card layout
+====================================================== */
+@media (min-width: 700px) and (max-width: 1100px) {
+
+    /* SHRINK LEFT SIDEBAR */
+    .left-section {
+        width: 40vw !important;       /* smaller */
+        min-width: 180px !important;  /* safe minimum */
+    }
+
+    /* EXPAND RIGHT SIDE */
+    .right-section {
+        width: 55vw !important;
+        padding: 0 10px !important;
+        overflow: hidden !important;
+    }
+
+    /* FIX H1 TITLE */
+    .spotifyPlaylists h1 {
+        font-size: 26px !important;
+        margin-bottom: 10px !important;
+    }
+
+    /* RESPONSIVE GRID — always 2 or 3 cards */
+    .cardContainer {
+        display: grid !important;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+        gap: 12px !important;
+        padding: 10px !important;
+        width: 100% !important;
+    }
+
+    /* REDUCE CARD WIDTH */
+    .card {
+        width: 90% !important;
+        padding: 10px !important;
+        min-width: 100px !important;
+        max-width: 150px !important;   /* prevent overflow */
+    }
+
+    /* REDUCE IMAGE SIZE */
+    .card img {
+        height: 150px !important;
+        border-radius: 4px;
+        object-fit: cover;
+    }
+
+    .card span {
+        font-size: 14px !important;
+        margin-top: 6px !important;
+    }
+
+    .card p {
+        font-size: 12px !important;
+        color: #b3b3b3 !important;
+    }
+}
+/* ============================================
+        MOBILE PLAYER BAR  (≤600px)
+=============================================== */
+@media (max-width: 600px) {
+
+    .playbar {
+        width: 100% !important;
+        left: 0 !important;
+        bottom: 0 !important;
+        border-radius: 0 !important;
+        padding: 8px !important;
+        height: auto !important;
+        flex-direction: column !important;
+    }
+
+    .abovebar {
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 6px !important;
+        width: 100% !important;
+        margin: 5px 0 !important;
+    }
+
+    .songinfo {
+        text-align: center !important;
+        font-size: 13px !important;
+        width: 100% !important;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    /* Playback buttons centered */
+    .songbuttons img {
+        width: 28px !important;
+    }
+
+    .songbuttons {
+        display: flex !important;
+        gap: 25px !important;
+        justify-content: center !important;
+    }
+
+    /* Time + volume stacked */
+    .timevol {
+        width: 100% !important;
+        justify-content: space-between !important;
+        font-size: 12px !important;
+    }
+
+    .volume img {
+        width: 20px !important;
+    }
+
+    .range input {
+        width: 70px !important;
+    }
+
+    /* Seekbar shrink */
+    .seekbar {
+        width: 90% !important;
+    }
+}
+/* ============================================
+        TABLET PLAYER BAR (600px–1024px)
+=============================================== */
+@media (min-width: 600px) and (max-width: 1024px) {
+
+    .playbar {
+        width: 100% !important;
+        left: 0 !important;
+        bottom: 0 !important;
+        border-radius: 10px !important;
+        padding: 10px 20px !important;
+    }
+
+    .abovebar {
+        gap: 10px !important;
+    }
+
+    .songinfo {
+        font-size: 14px !important;
+        width: 220px !important;
+    }
+
+    .songbuttons img {
+        width: 32px !important;
+    }
+
+    .timevol {
+        gap: 15px !important;
+    }
+
+    .range input {
+        width: 100px !important;
+    }
+
+    .seekbar {
+        width: 95% !important;
+    }
+}
+
